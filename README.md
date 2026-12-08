@@ -18,7 +18,6 @@ I build RAG and multi-agent systems in Python and ship the React and Next.js app
 - Based in Haryana, India
 - Open to Full Stack, Senior Software Engineer and AI Engineer roles
 - Available to join immediately
-- Portfolio: [vkrm-segta.github.io/vikram-segta-portfolio](https://vkrm-segta.github.io/vikram-segta-portfolio)
 - Email: [vkrmsegta@gmail.com](mailto:vkrmsegta@gmail.com)
 
 ---
